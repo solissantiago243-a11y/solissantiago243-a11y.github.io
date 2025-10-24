@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cuidemos el Agua Potable</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      background-color: #f5f9ff;
+      color: #0d47a1;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0d47a1, #42a5f5);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.3em;
+      opacity: 0.9;
+    }
+
+    nav {
+      background-color: #1565c0;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 15px 25px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #0d47a1;
+    }
+
+    section {
+      padding: 60px 10%;
+    }
+
+    .bloque {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 60px;
+    }
+
+    .bloque img {
+      width: 45%;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .texto {
+      width: 50%;
+      text-align: justify;
+    }
+
+    .bloque:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+
+    h2 {
+      color: #1565c0;
+      font-size: 1.8em;
+      border-bottom: 3px solid #64b5f6;
+      display: inline-block;
+      padding-bottom: 6px;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      line-height: 1.8em;
+    }
+
+    .reflexion-final {
+      background-color: #e3f2fd;
+      border-left: 6px solid #1565c0;
+      padding: 30px;
+      border-radius: 10px;
+      font-style: italic;
+      color: #0d47a1;
+      text-align: justify;
+    }
+
+    footer {
+      background-color: #0d47a1;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 800px) {
+      .bloque {
+        flex-direction: column;
+      }
+
+      .bloque img,
+      .texto {
+        width: 100%;
+      }
+
+      .texto {
+        margin-top: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1> CUIDEMOS EL AGUA POTABLE </h1>
+    <p>Un proyecto para concientizar a nuestra comunidad sobre el uso responsable del agua</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#quienes">Quiénes Somos</a>
+    <a href="#problema">Identificación del Problema</a>
+    <a href="#importancia">Importancia</a>
+    <a href="#consejos">Consejos</a>
+    <a href="#reflexion">Reflexión</a>
+  </nav>
+
+  <section id="inicio">
+    <div class="bloque">
+      <div class="texto">
+        <h2>Inicio</h2>
+        <p>
+          El agua es un recurso vital para todos los seres vivos. Sin embargo, muchas veces olvidamos su verdadero valor y la usamos de forma irresponsable.  
+          Nuestro proyecto busca promover una cultura de ahorro y uso consciente del agua potable, fomentando el respeto hacia este recurso esencial que garantiza la vida en nuestro planeta.
+        </p>
+      </div>
+      <img src="https://cdn0.geoenciclopedia.com/es/posts/6/8/7/escasez_de_agua_que_es_causas_consecuencias_y_soluciones_786_600.jpg">
+    </div>
+  </section>
+
+  <section id="quienes">
+    <div class="bloque">
+      <img src="https://usil-blog.s3.amazonaws.com/PROD/blog/image/Alumnos.jpg">
+      <div class="texto">
+        <h2>Quiénes Somos</h2>
+        <p>
+          Somos estudiantes de la Unidad Educativa del Milenio "Otto Arosemena Gómez".  
+          Nuestro compromiso es con el medio ambiente y con la educación ambiental.  
+          A través de este proyecto buscamos crear conciencia en nuestra comunidad sobre la importancia del uso responsable del agua potable, fomentando valores de respeto, responsabilidad y sostenibilidad ambiental.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="problema">
+    <div class="bloque">
+      <div class="texto">
+        <h2>Identificación del Problema</h2>
+        <p>
+          En nuestro sector hemos notado que muchas personas aún no tienen hábitos adecuados en el uso del agua potable.  
+          Se desperdicia agua al limpiar, al regar las plantas o incluso al dejar los grifos abiertos sin necesidad.  
+          Esto nos llevó a reflexionar sobre la necesidad de crear una propuesta educativa que promueva el cambio de hábitos, y así, ayudar a reducir el desperdicio de agua en nuestra comunidad.
+        </p>
+      </div>
+      <img src="https://www.shutterstock.com/shutterstock/videos/3463463893/thumb/12.jpg?ip=x480">
+    </div>
+  </section>
+
+  <section id="importancia">
+    <div class="bloque">
+      <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=80" alt="Agua pura en la naturaleza">
+      <div class="texto">
+        <h2>Importancia del Agua</h2>
+        <p>
+          El agua potable es un recurso limitado. Solo una mínima parte del agua en la Tierra está disponible para el consumo humano.  
+          Cuidarla no solo garantiza nuestra supervivencia, sino también el bienestar de las generaciones futuras.  
+          Aprender a valorar cada gota es esencial para mantener el equilibrio ambiental y asegurar un futuro sostenible.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="consejos">
+    <div class="bloque">
+      <div class="texto">
+        <h2>Consejos para Cuidar el Agua</h2>
+        <ul>
+          <li>🚿 Cierra el grifo mientras te cepillas los dientes o lavas los platos.</li>
+          <li>🔧 Repara las fugas o goteos de inmediato.</li>
+          <li>🌱 Riega las plantas temprano en la mañana o en la noche.</li>
+          <li>♻️ Reutiliza el agua cuando sea posible.</li>
+          <li>🚯 No arrojes basura o químicos al drenaje ni a los ríos.</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1521207418485-99c705420785?auto=format&fit=crop&w=1200&q=80" alt="Cuidar el agua en casa">
+    </div>
+  </section>
+
+  <section id="reflexion">
+    <h2>Reflexión Final</h2>
+    <div class="reflexion-final">
+      <p>
+        Cada gota cuenta. Cada acción, por pequeña que parezca, puede ser la diferencia entre la abundancia y la escasez.  
+        El agua no solo sacia nuestra sed, también da vida, alimenta los cultivos, limpia el aire y mantiene vivos los ecosistemas.  
+        Cuidar el agua es cuidar de nosotros mismos, de nuestras familias y de nuestro planeta.  
+        <br /><br />
+        Reflexionemos: ¿qué pasará si seguimos desperdiciando?  
+        El momento de actuar es ahora. Enseñemos con el ejemplo, eduquemos con responsabilidad y transformemos nuestras costumbres.  
+        El cambio empieza con una sola acción: cerrar el grifo, abrir la conciencia.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Proyecto de Grado: Concientización del Uso Responsable del Agua Potable</p>
+  </footer>
+</body>
+</html>
+
+
+
+
